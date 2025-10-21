@@ -1,0 +1,32 @@
+@use "../abstracts/config";
+
+// Team
+.team {
+  padding: 3rem 0 4rem;
+
+  &__title {
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  &__items {
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__item img {
+    border-radius: 10px;
+  }
+}
+
+// Media Queries
+@media (max-width: 768px) {
+  .team {
+    &__items {
+      flex-direction: column;
+    }
+  }
+}

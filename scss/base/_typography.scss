@@ -1,0 +1,16 @@
+@use "../abstracts/config";
+
+// Styles
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ul,
+ol {
+  list-style: none;
+}

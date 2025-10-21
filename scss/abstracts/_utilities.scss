@@ -1,0 +1,63 @@
+@use "./config";
+
+// Containers
+@mixin containers($width) {
+  width: 100%;
+  max-width: $width;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.container {
+  @include containers(1100px);
+
+  &--lg {
+    @include containers(1400px);
+  }
+
+  &--sm {
+    @include containers(900px);
+  }
+}
+
+// Background Classes
+@mixin background($bg, $color) {
+  background-color: $bg;
+  color: $color;
+}
+
+.bg-primary {
+  @include background(var(--primary-color), #333);
+}
+
+.bg-dark {
+  @include background(var(--dark-color), #fff);
+}
+
+.bg-dark .bg-primary {
+  padding: 0 0.2rem;
+}
+
+// Buttons
+@mixin buttons(
+  $border-color: #333,
+  $background: transparent,
+  $hover-bg: var(--dark-color),
+  $hover-color: #fff
+) {
+  display: inline-block;
+  border: 1px solid $border-color;
+  background-color: $background;
+  cursor: pointer;
+  padding: 1rem 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  &:hover {
+    background-color: $hover-bg;
+    color: $hover-color;
+  }
+}
+
+.btn {
+  @include buttons();
+}

@@ -1,0 +1,42 @@
+@use "../abstracts/config";
+
+// Contact
+.contact {
+  padding: 3rem 0 4rem;
+
+  &__title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  &__description {
+    max-width: max-content;
+    margin: 1rem auto 4rem;
+    text-align: center;
+  }
+
+  .form-group {
+    margin: 2rem 0;
+
+    input,
+    textarea {
+      border: none;
+      border-bottom: 1px solid #333;
+      width: 100%;
+      padding-bottom: 1rem;
+
+      &:focus {
+        outline: none;
+      }
+    }
+
+    textarea {
+      height: 200px;
+    }
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

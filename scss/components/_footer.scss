@@ -1,0 +1,53 @@
+@use "../abstracts/config";
+
+// Footer
+.footer {
+  border-top: 1px solid #aaa;
+  padding: 2rem 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+  }
+
+  img {
+    width: 120px;
+    height: 35px;
+  }
+
+  &__title {
+    font-size: 1.08rem;
+    margin-bottom: 0.5rem;
+  }
+
+  &__social-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    i {
+      text-align: center;
+    }
+  }
+}
+
+// Media Queries
+@media (max-width: 768px) {
+  .footer {
+    &__container {
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    &__social {
+      &-item {
+        gap: 0.5rem;
+      }
+    }
+  }
+}
